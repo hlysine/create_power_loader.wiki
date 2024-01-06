@@ -18,3 +18,6 @@ Only add chunk loaders to carriages that have functional actors. Carriages that 
 
 Having more than one chunk loader on the same carriage serves no extra purpose other than aesthetics. They appear functional with an active core but do not contribute to additional lag.
 
+Contraption controls are respected, so you can toggle the assembled loaders on the fly/with redstone.
+
+![image](https://github.com/hlysine/create_power_loader/assets/25472513/7746bbb4-d1e7-4174-ad2a-1183459170b6)
