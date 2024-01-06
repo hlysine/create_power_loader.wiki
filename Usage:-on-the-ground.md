@@ -28,7 +28,7 @@ Chunk loaders report their status via a comparator output:
 
 To deactivate a chunk loader, cut off its rotational power supply with a clutch:
 
-![image](https://github.com/hlysine/create_power_loader/assets/25472513/daf84af9-0669-4559-8181-c8568662ea83)
+![image](https://github.com/hlysine/create_power_loader/assets/25472513/fb71d629-831e-4188-860f-3765bdf00900)
 
 ### Note on deactivation
 
