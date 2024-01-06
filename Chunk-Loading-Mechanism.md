@@ -8,7 +8,7 @@ This page covers some general principles of chunk loading that apply to all mode
 | Block entities | ✔️      | Block entities are ticked in force-loaded chunks, so Create factories function properly.                                                          |
 | Entities       | ✔️      | Entities are ticked in force-loaded chunks, so contraptions and animal farms (such as egg farms) function properly.                               |
 | Random tick    | ❌      | Random ticks only happen near a player, so crops won't grow in force-loaded chunks if no one is nearby.                                           |
-| Mob spawning   | ❌      | Mob spawning only happens near a player (with additional conditions), so all mob farms do not function in force-loaded chunks if no one is nearby. |
+| Mob spawning   | ❌      | Mob spawning only happens near a player (with additional restrictions), so all mob farms do not function in force-loaded chunks if no one is nearby. |
 
 ## Chunk Loading Foundation
 
