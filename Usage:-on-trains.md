@@ -1,6 +1,6 @@
 ![image](https://github.com/hlysine/create_power_loader/assets/25472513/cd0d366c-dbec-4f8e-bd1b-2ba3433154b4)
 
-Chunk loaders can be placed on trains to keep the train and its surroundings loaded while the train is moving. 
+Chunk loaders can be placed on trains to keep the train and its surroundings loaded while the train is moving. Rotational power is not required, but they only work when the train is assembled.
 
 ## Loading Range
 
