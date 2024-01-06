@@ -5,7 +5,7 @@ Chunk loaders also work on assembled contraptions.
 - By default, only the brass chunk loader functions on contraptions. This can be changed in the server config.
 - Chunk loaders on assembled contraptions always load a 3x3 chunk area regardless of the setting on the value panel.
 - The loaded area is centered around the chunk loader block and moves with the block as the contraption moves.
-- Rotational power is not required.
+- Rotational power is not required but the contraption has to be assembled.
 
 ## Usage Tips
 
