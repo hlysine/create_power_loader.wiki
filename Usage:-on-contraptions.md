@@ -16,3 +16,7 @@ For contraptions on a bearing, it is usually better to use a chunk loader on the
 Since the loaded area is limited to 3x3, you may need more than 1 chunk loader on board if your contraption is too large.
 
 ![image](https://github.com/hlysine/create_power_loader/assets/25472513/1268d689-a9cd-43f4-bcd0-0bb20599ecda)
+
+Contraption controls are respected, so you can toggle the assembled loaders on the fly/with redstone.
+
+![image](https://github.com/hlysine/create_power_loader/assets/25472513/b0ea8268-06dc-4475-bd30-bfd2dc519ed5)
