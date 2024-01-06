@@ -1,6 +1,14 @@
 This page covers some general principles of chunk loading that apply to all modes of chunk loading offered by this mod.
 
-> This page includes some technical explanations of how this mod works, but you don't need to understand those to use this mod effectively! This is mostly written with server admins/developers in mind.
+## What works and what doesn't work
+
+| Feature        | Status | Explanation                                                                                                                                       |
+|----------------|--------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| Block updates  | ✔️      | Features based on block updates, such as most redstone components, function properly in force-loaded chunks.                                      |
+| Block entities | ✔️      | Block entities are ticked in force-loaded chunks, so Create factories function properly.                                                          |
+| Entities       | ✔️      | Entities are ticked in force-loaded chunks, so contraptions and animal farms (such as egg farms) function properly.                               |
+| Random tick    | ❌      | Random ticks only happen near a player, so crops won't grow in force-loaded chunks if no one is nearby.                                           |
+| Mob spawning   | ❌      | Mob spawning only happen near a player (with additional conditions), so all mob farms do not function in force-loaded chunks if no one is nearby. |
 
 ## Chunk Loading Foundation
 
