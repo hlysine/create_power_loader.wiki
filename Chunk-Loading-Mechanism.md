@@ -19,7 +19,7 @@ All chunks force-loaded by this mod are **entity-ticking**, corresponding to a *
 - It works in all dimensions, including custom dimensions (in theory).
 - Loading chunks with this mod has the same effect as loading chunks via the `/forceload` command, which means chunks remain loaded even if there are no players in the dimension, and the effect persists across game restarts.
 - Force-loading the same chunk in multiple ways does not increase lag.
-- When one chunk is force-loaded, a 7x7 chunk area centered around that chunk is loaded into RAM, with chunks closer to the center having more features enabled.
+- When one chunk is force-loaded, a 5x5 chunk area centered around that chunk is loaded into RAM, with chunks closer to the center having more features enabled.
 
 ## Power Loader's Implementation
 
