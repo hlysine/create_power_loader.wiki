@@ -20,7 +20,7 @@ The speed requirement is configurable in Power Loader's server config as a multi
 
 ## Usage Tips
 
-You can easily integrate chunk loaders with redstone to read their statuses and deactivate them automatically.
+You can easily integrate chunk loaders with redstone to read their status and deactivate them automatically.
 
 Chunk loaders report their status via a comparator output:
 
